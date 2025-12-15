@@ -1,0 +1,22 @@
+.frase {
+  background-color: #c8e6c9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 300px;
+  border-bottom: 3px solid green;
+}
+.frase-efeito {
+  color: green;
+}
+.sabor {
+  color: darkgreen;
+}
+.planos {
+  border-radius: 30px;
+  background-color: darkgreen;
+  color: white;
+  font-size: bold;
+  padding: 5px 36px;
+  margin-top: 15px;
+}

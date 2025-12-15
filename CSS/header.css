@@ -1,0 +1,36 @@
+.header-style {
+  display: flex;
+  background-color: green;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.header-logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-image {
+  width: 50px;
+  height: auto;
+}
+
+.bold-header {
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+}
+
+.nav-menu {
+  margin-top: 15px;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: white;
+  font-size: bold;
+}
